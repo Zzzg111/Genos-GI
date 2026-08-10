@@ -20,6 +20,7 @@ wandb/
 runs/
 checkpoints/
 models/
+release_assets/
 *.log
 *.pid
 
@@ -49,4 +50,3 @@ former/
 *.docx
 *.xlsx
 *.pdf
-
