@@ -1,0 +1,14 @@
+beautifulsoup4
+markdown
+matplotlib
+numpy
+pandas
+pyfaidx
+requests
+scikit-learn
+torch
+tqdm
+transformers
+wandb
+weasyprint
+

@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.conda
+
+# Experiment outputs and logs
+outputs/
+embedding/
+logs/
+wandb/
+runs/
+checkpoints/
+models/
+*.log
+*.pid
+
+# Large scientific data and model artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.fa
+*.fasta
+*.fna
+*.gff
+*.gff3
+*.gtf
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# Local/private work products
+former/
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+

@@ -1,0 +1,5 @@
+pair_id,gene_a,gene_b,gene_a_name,gene_b_name,true_label,interact_prob,direction_activation_prob,pred_label
+JUN_HKDC1_example,ENSG00000177606,ENSG00000156510,JUN,HKDC1,activation,0.9976,1.0000,activation
+TP53_ASCC3_example,ENSG00000141510,ENSG00000112249,TP53,ASCC3,activation,0.9548,1.0000,activation
+ZMAT3_HKDC1_example,ENSG00000172667,ENSG00000156510,ZMAT3,HKDC1,inhibition,0.9465,0.4976,inhibition
+
