@@ -9,6 +9,10 @@ This public repository contains the Genos-GI code, small examples, and a downloa
 ```text
 Genos-GI/
 ├── README.md
+├── LICENSE
+├── NOTICE
+├── CITATION.cff
+├── THIRD_PARTY_RESOURCES.md
 ├── MODEL_CARD.md
 ├── requirements.txt
 ├── examples/
@@ -153,5 +157,4 @@ python scripts/train_gene_interaction.py \
 
 KEGG, GENCODE, GRCh38, Genos, SIGNOR, and related resources should be obtained from their original providers and used according to their licenses. This repository intentionally excludes large generated artifacts, full embeddings, and restricted data.
 
-No open-source license has been selected yet. Unless a license file is added later, all rights are reserved by the authors.
-
+Original Genos-GI source code and documentation are licensed under the Apache License 2.0. The downstream classifier checkpoint is released under Apache-2.0 to the extent that the Genos-GI authors own the relevant rights. This license does not relicense third-party datasets, model weights, reference genomes, annotations or restricted derived materials. See `THIRD_PARTY_RESOURCES.md` before redistributing data or model artifacts.

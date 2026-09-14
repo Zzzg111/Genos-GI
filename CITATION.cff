@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Genos-GI, please cite the associated manuscript and this software release."
+title: "Genos-GI"
+authors:
+  - family-names: "Genos-GI authors"
+version: 1.0.0
+date-released: 2026-08-10
+license: Apache-2.0
+repository-code: "https://github.com/Zzzg111/Genos-GI"
+url: "https://github.com/Zzzg111/Genos-GI/releases/tag/v1.0.0"
+identifiers:
+  - type: url
+    value: "https://github.com/Zzzg111/Genos-GI"
+    description: "Project repository"
+  - type: url
+    value: "https://github.com/Zzzg111/Genos-GI/releases/tag/v1.0.0"
+    description: "Current public checkpoint release"
+abstract: >-
+  Genos-GI uses ordered Genos-10B locus embeddings and a multitask classifier
+  to score candidate directed gene pairs under KEGG-derived supervision.

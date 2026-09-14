@@ -57,5 +57,4 @@ The model does not explicitly encode cell type, stimulation condition, chromatin
 
 ## License
 
-No open-source license has been selected yet. Unless a license file is added later, all rights are reserved by the authors.
-
+Original Genos-GI source code and documentation are licensed under the Apache License 2.0. The downstream classifier checkpoint is released under Apache-2.0 to the extent that the Genos-GI authors own the relevant rights. Third-party resources, including Genos-10B, KEGG, GRCh38 and GENCODE, are not relicensed and remain subject to their original terms. See `THIRD_PARTY_RESOURCES.md`.
